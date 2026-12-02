@@ -1,0 +1,34 @@
+name: tv_app
+description: "Wakelist TV - plays your YouTube playlist when the alarm rings."
+publish_to: 'none'
+version: 1.0.2+3
+resolution: workspace
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared:
+    path: ../../packages/shared
+  crypto: ^3.0.6
+  equatable: ^3.0.0
+  flutter_bloc: ^9.1.1
+  get_it: ^9.0.0
+  intl: ^0.20.2
+  path: ^1.9.1
+  shelf: ^1.4.2
+  shelf_router: ^1.1.4
+  sqflite: ^2.4.2
+  youtube_player_iframe: ^6.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  bloc_test: ^10.0.0
+  fake_async: ^1.3.3
+
+flutter:
+  uses-material-design: true

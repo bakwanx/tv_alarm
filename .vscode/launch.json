@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Wakelist TV",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "apps/tv_app",
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "Wakelist Remote",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "apps/remote_app",
+      "program": "lib/main.dart"
+    }
+  ]
+}
